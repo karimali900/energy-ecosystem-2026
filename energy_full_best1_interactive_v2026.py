@@ -34,7 +34,7 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s | %(levelname)-5s | 
 RECIPIENT_LIST = ["90.karim@gmail.com", "karimali900@yahoo.ca"]
 EMAIL_FROM = "90.karim@gmail.com"
 # It is recommended to set this as an environment variable for security
-EMAIL_PASSWORD = os.getenv("EMAIL_PASSWORD", "rakp ehju ldjy zazr") 
+EMAIL_PASSWORD = os.getenv("EMAIL_PASSWORD", "werp ujkh ldjjlyn y zazr") 
 SMTP_SERVER = "smtp.gmail.com"
 SMTP_PORT = 587
 
